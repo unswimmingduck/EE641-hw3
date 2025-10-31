@@ -1,0 +1,29 @@
+{
+  "baseline": 0.1,
+  "heads": {
+    "enc_self_L0_H0": 0.0005,
+    "enc_self_L0_H1": 0.0005,
+    "enc_self_L0_H2": 0.087,
+    "enc_self_L0_H3": 0.0755,
+    "enc_self_L1_H0": 0.0995,
+    "enc_self_L1_H1": 0.0905,
+    "enc_self_L1_H2": 0.1,
+    "enc_self_L1_H3": 0.094,
+    "dec_self_L0_H0": 0.095,
+    "dec_self_L0_H1": 0.0655,
+    "dec_self_L0_H2": 0.1,
+    "dec_self_L0_H3": 0.0615,
+    "dec_self_L1_H0": 0.052,
+    "dec_self_L1_H1": 0.0525,
+    "dec_self_L1_H2": 0.091,
+    "dec_self_L1_H3": 0.1025,
+    "cross_L0_H0": 0.0945,
+    "cross_L0_H1": 0.062,
+    "cross_L0_H2": 0.1005,
+    "cross_L0_H3": 0.0925,
+    "cross_L1_H0": 0.1005,
+    "cross_L1_H1": 0.0655,
+    "cross_L1_H2": 0.1,
+    "cross_L1_H3": 0.1
+  }
+}

@@ -1,0 +1,4 @@
+{
+  "baseline_acc": 0.1,
+  "prunable_fraction@<0.01drop": 0.5833333333333334
+}
